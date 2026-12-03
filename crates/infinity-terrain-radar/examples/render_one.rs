@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Headless smoke test: `cargo run -p infinity-terrain-radar --example render_one -- <db.itr> <lat> <lon> <range_nm> <alt_ft> <out.png>`
 
 use infinity_terrain_radar::{Dataset, FrameOptions, LatLon, Renderer};

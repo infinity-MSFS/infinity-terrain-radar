@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Infinity Simulations LLC.
+# SPDX-License-Identifier: MIT
+
 [workspace]
 resolver = "2"
 members = [
@@ -10,7 +13,7 @@ members = [
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-license = "Proprietary"
+license = "MIT"
 publish = false
 
 [workspace.dependencies]

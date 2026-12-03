@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 // Terrain radar fragment shader.
 // Heading-up, aircraft centered. Each pixel is projected onto a local tangent plane,
 // converted to lat/lon, and sampled from an assembled heightmap of the visible tiles.

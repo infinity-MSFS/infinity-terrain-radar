@@ -68,3 +68,8 @@ let png = r.render_png(&FrameOptions {
     range_nm: 40.0, heading: 0.0, altitude_ft: 5000.0,
 })?;
 ```
+
+
+## License
+
+MIT. See [LICENSE](LICENSE).

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! `itr-build` — turn a tree of SRTM3 `.hgt.zip` tiles into one packed `.itr` file.
 //!
 //! Source layout (taclink's downloader): `<srtm>/<Region>/<TILE>.hgt.zip`, where each

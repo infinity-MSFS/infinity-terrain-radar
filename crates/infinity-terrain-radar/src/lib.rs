@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Infinity Terrain Radar: read a packed `.itr` terrain database and render a
 //! heading-up, altitude-referenced ground-map image with a headless wgpu pipeline.
 //!

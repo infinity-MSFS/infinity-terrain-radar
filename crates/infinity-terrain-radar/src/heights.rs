@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Heights for a client that colours its own picture — the DC-10 family's
 //! EGPWS displays, which ask with `format: "elevation"`: a north-up square of
 //! the database's own heights, GPU-free, on exactly the renderer's projection.

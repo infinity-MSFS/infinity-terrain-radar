@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! The `.itr` (Infinity Terrain Radar) container format.
 //!
 //! A single file holding the whole landmass as a sparse grid of 1°×1° tiles.

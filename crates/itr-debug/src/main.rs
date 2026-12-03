@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! `itr-debug` — interactive preview for an `.itr` terrain database.
 //!
 //! Loads a database, renders it with the same headless pipeline the manager uses,
